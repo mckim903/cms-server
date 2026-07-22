@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# CMS — runtime data (개인 노트, internal state)
+.cms/knowledge.db
+.cms/knowledge.db-journal
+.cms/*.json
+.cms/folds/
+
+# Personal — 절대 push 금지
+memory/
+secrets/
+.agents/
+.firecrawl/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Env
+.env
+.env.local
+*.env
